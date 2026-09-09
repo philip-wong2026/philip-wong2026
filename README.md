@@ -1,0 +1,17 @@
+Accountant by training. I automate the parts of my job that nobody else was ever going to automate.
+
+Most of what I publish here started as something I needed on a Tuesday afternoon — a policy circular I couldn't afford to misread, a tax review that had to survive an audit, a pile of numbers that had to be right the first time.
+
+### What's public
+
+**[china-policy-decoding](https://github.com/philip-wong2026/china-policy-decoding)** — reads a Chinese government document into three answers: what it actually says, what it means for you, and what you can act on today. Built because summaries kept dropping the one line that binds you, which is almost always in the attachment rather than the circular.
+
+**[china-construction-fintax-skills](https://github.com/philip-wong2026/china-construction-fintax-skills)** — finance and tax skills for Chinese construction firms. Project ledgers, contract terms, cost allocation, invoice discipline. It produces review checklists, not conclusions: a human still signs.
+
+**[agentrank-evidence](https://github.com/philip-wong2026/agentrank-evidence)** — methodology and evidence boundaries for the audits I run, published so the claims can be checked.
+
+### How I work
+
+Two rules I don't bend. **Every number has a named source** — where two sources disagree, the line is dropped rather than averaged. And **"not published" is a fact, not a blank to fill** — a missing figure stays missing.
+
+I write in Chinese first and translate after, so the English here reads plain. That's deliberate.
