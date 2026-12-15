@@ -12,5 +12,3 @@ One person, a crew of AI agents, and rules enforced by code instead of memory. C
 ### How I work
 
 Two rules I don't bend. **Every number has a named source** — where two sources disagree, the line is dropped rather than averaged. And **"not published" is a fact, not a blank to fill** — a missing figure stays missing.
-
-I write in Chinese first and translate after, so the English here reads plain. That's deliberate.
